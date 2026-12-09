@@ -32,8 +32,9 @@ Built by `python src/build_auto.py --date YYYY-MM-DD --dir <folder>`:
   montage of the clips; meta.json gets "synthetic": true (YouTube AI label). Flow clip prompt:
   "Photorealistic vertical cinematic shot: <scene that SHOWS the fact, with clear motion>. Dramatic lighting, slow
   camera move. No narration, no speech, no subtitles, no on-screen text, no people's faces close-up." (the Hindi voice
-  and captions are added by the pipeline, so clips must be silent of speech). Omni 1.1 Flash, 9:16, 10s, x1 = 15
-  credits each, 45 total.
+  and captions are added by the pipeline, so clips must be silent of speech). Settings (Rushikesh, 2026-12-09, after
+  Omni 1.1 Flash was removed from Flow): Omni 1.2 Flash, 9:16, 360p, 10s, x1 = 10 credits each, 30 total. Download each
+  clip with right-click > Download > "720p Upscaled" (free), so the final video is still 720p.
 - LAYOUT (Rushikesh, 2026-11-19, replaces the 2026-11-16 bottom panel; he sent a reference screenshot): the clip
   FILLS THE WHOLE SCREEN. NO channel name / handle on the video (Rushikesh, 2026-11-19). Words sit at the bottom over a
   dark fade: a yellow line
@@ -57,11 +58,11 @@ Topic queue (alternate What if / History-mystery): What if the Moon disappeared?
 The 1000 credits REFILL EVERY MONTH. A month needs about 945-1080 (13-14 Facts + 4-5 stories), so there is almost
 no spare: avoid regenerations early in the month, and if the balance runs short before the refill, notify him
 instead of making a cheaper or partial video.
-Weekly plan = 225 credits: 3 Flow Facts (Mon/Wed/Fri, 3 clips x 15 = 45 each) + 1 Sunday story (6 clips x 15 = 90).
+Weekly plan: 3 Flow Facts (Mon/Wed/Fri, 3 clips x 10 = 30 each, 90/week) + 1 Sunday story (story costs need re-checking: Omni 1.1 Flash is gone).
 Every Flow run must:
-1. Read the credit balance shown in Google Flow BEFORE generating. If it cannot cover the whole video (45 Facts /
+1. Read the credit balance shown in Google Flow BEFORE generating. If it cannot cover the whole video (30 Facts /
    90 story), generate nothing (no half-made videos) and tell him: balance, what is needed, and to top up or wait.
-2. Spend carefully: Omni 1.1 Flash 10s x1 only; write a careful prompt first; regenerate at most ONE clip per video,
+2. Spend carefully: Facts = Omni 1.2 Flash 360p 10s x1 only (download as 720p Upscaled); write a careful prompt first; regenerate at most ONE clip per video,
    and only if it is clearly unusable. Never use a dearer model or x2/x4 outputs unless he asks.
 3. End the message to him with: "Flow credits: used <n>, left <m> (~<m/225, one decimal> weeks of videos)".
 4. If the balance after the run is under 225, add: "⚠️ Flow credits low - less than one week left."
