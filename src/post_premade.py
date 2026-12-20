@@ -26,6 +26,26 @@ sys.path.insert(0, os.path.dirname(__file__))
 from daily import PREMADE_TIMES, IST, CONFIG, today_ist  # noqa: E402
 
 NONE_FOUND = 3
+REPEAT = 4
+
+
+def already_posted(title, day):
+    """Return the studio/posted.json record whose title is (nearly) the same, else None."""
+    from difflib import SequenceMatcher
+    import re
+    p = os.path.join(os.path.dirname(__file__), "..", "studio", "posted.json")
+    try:
+        posted = json.load(open(p, encoding="utf-8"))["posted"]
+    except (OSError, ValueError, KeyError):
+        return None
+    norm = lambda t: " ".join(w for w in re.sub(r"#\w+|[^\w\s]", " ", t.lower()).split()
+                              if w not in ("shorts", "facts", "3"))
+    for r in posted:
+        if r.get("date") == day:  # this same video (re-run of today's slot)
+            continue
+        if SequenceMatcher(None, norm(title), norm(r["title"])).ratio() >= 0.7:
+            return r
+    return None
 
 
 def main():
@@ -53,6 +73,12 @@ def main():
         total += len(t) + 2
     synthetic = bool(meta.get("synthetic", False))
     print(f"{day} {a.slot} | pre-made | {title} | AI label: {synthetic}")
+    clash = already_posted(title, day.isoformat())
+    if clash and not meta.get("allow_repeat"):
+        print(f"::error title=Repeat blocked::\"{title}\" is too close to the already posted "
+              f"\"{clash['title']}\" ({clash.get('date')}). Make a new topic (studio/check_repeats.py), "
+              f"or set \"allow_repeat\": true in meta.json if this is intended.")
+        return REPEAT
     if meta.get("voiceover"):
         # Facts videos: speak the narration over the music. If TTS fails, upload without voice.
         os.makedirs("out", exist_ok=True)

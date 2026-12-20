@@ -74,7 +74,20 @@ Every Flow run must:
 - Every topic must be true and checkable (2 reliable sources for anything new), surprising, and visual (easy to SHOW in a
   Flow clip). No politics, tragedy, medical claims, celebrity gossip, rumours, brands, or anything not advertiser-friendly.
 - Hook = the most shocking fact as a question or bold claim in the first 2 seconds; titles <= 60 chars, curiosity without lying.
-- Never repeat a topic or a fact already in studio/auto_shorts.json, studio/topics_log.json or questions.json.
+- NO REPEATS (Rushikesh, 2026-12-20, after "What if Earth stopped spinning?" was posted twice): never repeat a topic,
+  a story or a single fact that is already on the channel - not in a Short, not in a quiz answer or quiz fact line.
+  The record of everything posted is studio/posted.json (every non-quiz Short: date, title, topic, facts, YouTube id)
+  plus questions.json / hard_questions.json. ~/Downloads/IamRushi_Shorts/log.json on the Mac is only a local copy.
+  * Trend planner: after editing studio/auto_shorts.json run `python3 studio/check_repeats.py` and fix EVERY hit
+    (replace the fact / topic with a new verified one) until it prints "0 with repeats". Also keep the Sunday stories
+    alternating "What if" / true story-mystery, and never two Earth-from-space stories in a row.
+  * Every Flow Facts / Sunday story run: first run `python3 studio/check_repeats.py --date <that date>`. If it reports
+    a repeat, replace that entry with a fresh verified topic (and push the fix) BEFORE spending any Flow credits.
+  * A hit that is clearly a false alarm (e.g. only a number matches) may be silenced by adding a substring of the hit
+    to that entry's "repeat_ok" list - only after reading it.
+  * After every upload: append a record to studio/posted.json (studio/check_repeats.py add_posted()) and push to main.
+  * Upload guard: src/post_premade.py refuses (exit 4, run fails) a video whose title is nearly the same as one in
+    studio/posted.json. Only set "allow_repeat": true in meta.json if Rushikesh asks for a repeat.
 - Each video must look different from the last one (new scenes, angles, colours) - YouTube demonetizes repetitive,
   mass-produced content. Always keep the AI label on Flow videos.
 
@@ -90,7 +103,7 @@ Every Flow run must:
 9. Engagement: pin a comment with the question; reply to early comments.
 
 ## Output
-Save finals to ~/Downloads/IamRushi_Shorts/final as YYYY-MM-DD_<type>_<slug>.mp4 (+ an upload copy under 10 MB) and a YYYY-MM-DD_upload.txt with title/description/tags/AI-label per video. Append to log.json {date, type, topic, title} and never repeat a topic in log.json.
+Save finals to ~/Downloads/IamRushi_Shorts/final as YYYY-MM-DD_<type>_<slug>.mp4 (+ an upload copy under 10 MB) and a YYYY-MM-DD_upload.txt with title/description/tags/AI-label per video. Append to log.json {date, type, topic, title} AND to studio/posted.json in the repo (the record the repeat check uses).
 Upload (automatic): push the evening video to the `premade` branch of github.com/21Rushi/quiz-shorts as
 `<YYYY-MM-DD>/evening/video.mp4` (the <10 MB upload copy) + `meta.json`:
 {"title","description","tags":[...],"synthetic": true for Flow (story or Flow Facts) / false for photo Facts,"language":"hi"|"en","type","topic",
