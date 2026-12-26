@@ -1554,64 +1554,66 @@
  {
   "date": "2026-12-27",
   "kind": "story",
-  "topic": "Easter Island moai: how they moved",
+  "topic": "Luna 1 (launched 2 Jan 1959): first spacecraft to escape Earth's gravity, made an artificial sodium comet, missed the Moon by ~6,000 km, now orbits the Sun",
   "accent": [
-   90,
+   60,
    110,
-   80
+   200
   ],
-  "title_en": "How did they MOVE these giant statues? 🗿 #shorts",
-  "title_hi": "इन विशाल मूर्तियों को कैसे हिलाया गया? 🗿 #shorts",
-  "desc_en": "The mystery of Easter Island's moai statues 🗿",
-  "desc_hi": "ईस्टर आइलैंड की मोआई मूर्तियों का रहस्य 🗿",
-  "hashtags": "#easterisland #moai #mystery #history #shorts",
+  "title_en": "The first Moon probe MISSED - and made history 🚀 #shorts",
+  "title_hi": "चाँद का पहला यान चूक गया, फिर भी इतिहास रचा! 🚀 #shorts",
+  "desc_en": "January 1959: Luna 1 aimed for the Moon, flew past it - and became the first spacecraft to orbit the Sun 🚀\nThe true story of a 'failure' that made space history.\nWould you call it a fail? Comment!",
+  "desc_hi": "जनवरी 1959: लूना 1 चाँद की ओर गया, उससे आगे निकल गया, और सूरज की परिक्रमा करने वाला पहला यान बना 🚀\nएक 'नाकामी' की सच्ची कहानी, जिसने इतिहास रचा।\nक्या आप इसे नाकामी कहेंगे? कमेंट करें!",
+  "hashtags": "#space #luna1 #moon #science #shorts",
   "tags": [
-   "easter island",
-   "moai",
-   "mystery",
-   "history",
+   "luna 1",
+   "moon mission",
+   "space history",
+   "first spacecraft",
+   "artificial comet",
+   "space facts",
    "hindi facts",
    "shorts"
   ],
   "beats": [
    {
-    "scene": "MOAI",
-    "en": "On a tiny Pacific island stand nearly 1,000 giant stone heads.",
-    "hi": "प्रशांत महासागर के एक छोटे से द्वीप पर करीब हज़ार विशाल पत्थर की मूर्तियाँ खड़ी हैं।",
-    "vo": "प्रशांत महासागर के एक छोटे से द्वीप पर करीब हज़ार विशाल पत्थर की मूर्तियाँ खड़ी हैं।"
+    "scene": "MISSED!",
+    "en": "The first spacecraft ever sent to the Moon... missed it. And that made history!",
+    "hi": "चाँद की ओर भेजा गया पहला अंतरिक्ष यान उससे चूक गया... और इसी से इतिहास बन गया!",
+    "vo": "चाँद की ओर भेजा गया पहला अंतरिक्ष यान उससे चूक गया... और इसी से इतिहास बन गया!"
    },
    {
-    "scene": "RAPA NUI",
-    "en": "This is Easter Island, called Rapa Nui by its people.",
-    "hi": "यह है ईस्टर आइलैंड, जिसे वहाँ के लोग रापा नुई कहते हैं।",
-    "vo": "यह है ईस्टर आइलैंड, जिसे वहाँ के लोग रापा नुई कहते हैं।"
+    "scene": "JAN 1959",
+    "en": "In January 1959, a probe called Luna 1 blasted off, aiming to hit the Moon.",
+    "hi": "जनवरी 1959 में लूना 1 नाम का यान चाँद से टकराने के इरादे से उड़ा।",
+    "vo": "जनवरी उन्नीस सौ उनसठ में, लूना वन नाम का यान, चाँद से टकराने के इरादे से उड़ा।"
    },
    {
-    "scene": "HEAVY",
-    "en": "Many weigh several tonnes - some far more.",
-    "hi": "इनमें से कई का वज़न कई टन है, और कुछ तो उससे भी कहीं ज़्यादा।",
-    "vo": "इनमें से कई का वज़न कई टन है, और कुछ तो उससे भी कहीं ज़्यादा।"
+    "scene": "ESCAPE",
+    "en": "It became the first spacecraft fast enough to escape Earth's gravity.",
+    "hi": "यह धरती के गुरुत्वाकर्षण से बच निकलने जितनी रफ़्तार पाने वाला पहला यान बना।",
+    "vo": "यह धरती के गुरुत्वाकर्षण से बच निकलने जितनी रफ़्तार पाने वाला पहला यान बना।"
    },
    {
-    "scene": "HOW?",
-    "en": "There were no cranes or trucks. So how were they moved?",
-    "hi": "तब न क्रेन थीं, न ट्रक। तो इन्हें हिलाया कैसे गया?",
-    "vo": "तब न क्रेन थीं, न ट्रक। तो इन्हें हिलाया कैसे गया?"
+    "scene": "COMET",
+    "en": "On the way, it released a glowing cloud of sodium gas - a man-made comet seen from Earth!",
+    "hi": "रास्ते में इसने सोडियम गैस का चमकता बादल छोड़ा, एक नकली धूमकेतु, जो धरती से दिखा!",
+    "vo": "रास्ते में इसने सोडियम गैस का चमकता बादल छोड़ा, एक नकली धूमकेतु, जो धरती से दिखा!"
    },
    {
-    "scene": "WALK",
-    "en": "Experiments show people could 'walk' them upright, rocking them with ropes.",
-    "hi": "प्रयोग बताते हैं कि लोग रस्सियों से हिलाते हुए इन्हें खड़े-खड़े चलवा सकते थे।",
-    "vo": "प्रयोग बताते हैं कि लोग रस्सियों से हिलाते हुए इन्हें खड़े-खड़े चलवा सकते थे।"
+    "scene": "6,000 KM",
+    "en": "Then it flew past the Moon, missing it by about 6,000 km.",
+    "hi": "फिर यह चाँद के पास से निकल गया, करीब 6,000 किलोमीटर से चूककर।",
+    "vo": "फिर यह चाँद के पास से निकल गया, करीब छह हज़ार किलोमीटर से चूककर।"
    },
    {
-    "scene": "?!",
-    "en": "The islanders' stories even say the statues 'walked'. Amazing, right? Comment!",
-    "hi": "द्वीप की पुरानी कहानियाँ भी कहती हैं कि मूर्तियाँ चलकर आई थीं। कमाल है ना? कमेंट करें!",
-    "vo": "द्वीप की पुरानी कहानियाँ भी कहती हैं कि मूर्तियाँ चलकर आई थीं। कमाल है ना? कमेंट करें!"
+    "scene": "SUN ORBIT",
+    "en": "Today it still circles the Sun - the first human-made object to do so. A fail or a win? Comment and follow for more!",
+    "hi": "आज भी यह सूरज के चक्कर लगा रहा है, ऐसा करने वाली पहली इंसानी चीज़! नाकामी या जीत? कमेंट करें और फ़ॉलो करें!",
+    "vo": "आज भी यह सूरज के चक्कर लगा रहा है, ऐसा करने वाली पहली इंसानी चीज़! नाकामी या जीत? कमेंट करें और फ़ॉलो करें!"
    }
   ],
-  "tag": "TRUE MYSTERY",
+  "tag": "TRUE STORY",
   "beat_len": 9
  },
  {
@@ -1718,49 +1720,59 @@
  {
   "date": "2027-01-01",
   "kind": "facts",
-  "topic": "New Year: Kiribati first, American Samoa last, fireworks from China",
+  "topic": "New Year space: Earth travelled ~940 million km in a year, ~30 km per second, galactic year ~230 million years",
   "accent": [
-   220,
-   170,
-   30
+   230,
+   160,
+   40
   ],
-  "title_en": "This country sees the New Year FIRST! 🎆 3 facts #shorts",
-  "title_hi": "यह देश सबसे पहले नया साल मनाता है! 🎆 #shorts",
-  "desc_en": "Happy New Year! 3 facts about New Year around the world 🎆",
-  "desc_hi": "नया साल मुबारक! दुनिया भर के नए साल पर 3 फैक्ट्स 🎆",
-  "hashtags": "#newyear #happynewyear #facts #didyouknow #shorts",
+  "title_en": "You travelled 940 MILLION km in 2026! 🌍 #shorts",
+  "title_hi": "2026 में आपने 94 करोड़ किमी का सफ़र किया! 🌍 #shorts",
+  "desc_en": "Happy New Year! 🌍 While you celebrated, Earth finished one more giant lap around the Sun.\n3 space facts about the trip you just took.\nHow are you starting 2027? Comment!",
+  "desc_hi": "नया साल मुबारक! 🌍 धरती ने सूरज का एक और विशाल चक्कर पूरा कर लिया।\nआपके इस सफ़र पर अंतरिक्ष के 3 फैक्ट्स।\n2027 की शुरुआत कैसे कर रहे हैं? कमेंट करें!",
+  "hashtags": "#newyear #space #facts #didyouknow #shorts",
   "tags": [
-   "new year facts",
-   "happy new year",
-   "kiribati",
-   "fireworks",
+   "new year space facts",
+   "earth orbit",
+   "happy new year 2027",
+   "galactic year",
+   "space facts",
    "hindi facts",
    "shorts"
   ],
   "beats": [
    {
     "scene": "2027",
-    "en": "Happy New Year! 3 facts about New Year around the world",
-    "hi": "नया साल मुबारक! दुनिया भर के नए साल पर तीन फैक्ट्स सुनिए!",
-    "vo": "नया साल मुबारक! दुनिया भर के नए साल पर तीन फैक्ट्स सुनिए!"
+    "en": "Happy New Year! You just finished a giant trip through space - 3 facts",
+    "hi": "नया साल मुबारक! आपने अभी-अभी अंतरिक्ष का एक विशाल सफ़र पूरा किया है, सुनिए तीन फैक्ट्स!",
+    "vo": "नया साल मुबारक! आपने अभी-अभी अंतरिक्ष का एक विशाल सफ़र पूरा किया है, सुनिए तीन फैक्ट्स!"
    },
    {
     "scene": "#1",
-    "en": "Kiribati's Line Islands are among the first places to welcome the New Year.",
-    "hi": "किरिबाती के लाइन आइलैंड्स नया साल सबसे पहले मनाने वाली जगहों में हैं।",
-    "vo": "किरिबाती के लाइन आइलैंड्स नया साल सबसे पहले मनाने वाली जगहों में हैं।"
+    "en": "In one year, Earth carries you about 940 million km around the Sun!",
+    "hi": "एक साल में धरती आपको सूरज के चारों ओर करीब 94 करोड़ किलोमीटर घुमा लाती है!",
+    "vo": "एक साल में धरती आपको सूरज के चारों ओर करीब चौरानवे करोड़ किलोमीटर घुमा लाती है!",
+    "hl": [
+     "940 million km"
+    ]
    },
    {
     "scene": "#2",
-    "en": "American Samoa is among the last inhabited places - about a day later!",
-    "hi": "अमेरिकन समोआ नया साल सबसे आख़िर में मनाने वाली जगहों में है, करीब एक दिन बाद!",
-    "vo": "अमेरिकन समोआ नया साल सबसे आख़िर में मनाने वाली जगहों में है, करीब एक दिन बाद!"
+    "en": "That means Earth moves about 30 km every single second.",
+    "hi": "यानी धरती हर एक सेकंड में करीब 30 किलोमीटर चलती है।",
+    "vo": "यानी धरती हर एक सेकंड में करीब तीस किलोमीटर चलती है।",
+    "hl": [
+     "30 km"
+    ]
    },
    {
     "scene": "#3",
-    "en": "Fireworks were invented in China over 1,000 years ago. How are you celebrating? Comment!",
-    "hi": "आतिशबाज़ी का आविष्कार चीन में हज़ार साल से भी पहले हुआ था। आप कैसे मना रहे हैं? कमेंट करें!",
-    "vo": "आतिशबाज़ी का आविष्कार चीन में हज़ार साल से भी पहले हुआ था। आप कैसे मना रहे हैं? कमेंट करें!"
+    "en": "And the Sun takes about 230 million years to circle our galaxy once! Which one shocked you? Comment!",
+    "hi": "और सूरज को हमारी आकाशगंगा का एक चक्कर लगाने में करीब 23 करोड़ साल लगते हैं! कौन सा फैक्ट चौंकाया? कमेंट करें!",
+    "vo": "और सूरज को हमारी आकाशगंगा का एक चक्कर लगाने में करीब तेईस करोड़ साल लगते हैं! कौन सा फैक्ट चौंकाया? कमेंट करें!",
+    "hl": [
+     "230 million years"
+    ]
    }
   ]
  },
