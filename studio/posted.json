@@ -2,6 +2,21 @@
  "_note": "Every non-quiz Short already on the channel. Never plan a topic or fact that is already here or in questions.json / hard_questions.json. Append one record after every upload. Checked by studio/check_repeats.py.",
  "posted": [
   {
+   "date": "2026-12-27",
+   "kind": "story",
+   "title": "The first Moon probe MISSED - and made history 🚀 #shorts",
+   "youtube": "CqonokE1Hcw",
+   "topic": "Luna 1 (launched 2 Jan 1959): first spacecraft to escape Earth's gravity, made an artificial sodium comet, missed the Moon by ~6,000 km, now orbits the Sun",
+   "facts": [
+    "The first spacecraft ever sent to the Moon... missed it. And that made history!",
+    "In January 1959, a probe called Luna 1 blasted off, aiming to hit the Moon.",
+    "It became the first spacecraft fast enough to escape Earth's gravity.",
+    "On the way, it released a glowing cloud of sodium gas - a man-made comet seen from Earth!",
+    "Then it flew past the Moon, missing it by about 6,000 km.",
+    "Today it still circles the Sun - the first human-made object to do so. A fail or a win? Comment and follow for more!"
+   ]
+  },
+  {
    "date": "2026-12-20",
    "kind": "story",
    "title": "What if Earth STOPPED spinning? 🌍 #shorts",
