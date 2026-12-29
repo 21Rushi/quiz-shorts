@@ -2,6 +2,19 @@
  "_note": "Every non-quiz Short already on the channel. Never plan a topic or fact that is already here or in questions.json / hard_questions.json. Append one record after every upload. Checked by studio/check_repeats.py.",
  "posted": [
   {
+   "date": "2026-12-28",
+   "kind": "facts",
+   "title": "Sharks are OLDER than trees! 🦈 3 Animal facts #shorts",
+   "youtube": "aZO0GWtxTY8",
+   "topic": "Animals 4: sharks older than trees, otters hold hands, butterflies taste with feet",
+   "facts": [
+    "3 animal facts that sound unreal",
+    "Sharks have existed for over 400 million years - longer than trees!",
+    "Sea otters hold hands while sleeping so they don't drift apart.",
+    "Butterflies taste with their feet! Which one shocked you? Comment!"
+   ]
+  },
+  {
    "date": "2026-12-27",
    "kind": "story",
    "title": "The first Moon probe MISSED - and made history 🚀 #shorts",
