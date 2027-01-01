@@ -2,6 +2,19 @@
  "_note": "Every non-quiz Short already on the channel. Never plan a topic or fact that is already here or in questions.json / hard_questions.json. Append one record after every upload. Checked by studio/check_repeats.py.",
  "posted": [
   {
+   "date": "2027-01-01",
+   "kind": "facts",
+   "title": "You travelled 940 MILLION km in 2026! 🌍 #shorts",
+   "youtube": "m_FX95qLWXQ",
+   "topic": "New Year space: Earth travelled ~940 million km in a year, ~30 km per second, galactic year ~230 million years",
+   "facts": [
+    "Happy New Year! You just finished a giant trip through space - 3 facts",
+    "In one year, Earth carries you about 940 million km around the Sun!",
+    "That means Earth moves about 30 km every single second.",
+    "And the Sun takes about 230 million years to circle our galaxy once! Which one shocked you? Comment!"
+   ]
+  },
+  {
    "date": "2026-12-28",
    "kind": "facts",
    "title": "Sharks are OLDER than trees! 🦈 3 Animal facts #shorts",
