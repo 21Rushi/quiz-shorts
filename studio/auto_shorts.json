@@ -1944,49 +1944,50 @@
  {
   "date": "2027-01-08",
   "kind": "facts",
-  "topic": "History 2: shortest war, Napoleon's height, Vikings no horned helmets",
+  "topic": "Space 5: Galileo found Jupiter's moons 7 Jan 1610, Europa's hidden ocean, Io 400 volcanoes",
   "accent": [
-   170,
+   200,
    120,
-   50
+   60
   ],
-  "title_en": "The shortest war lasted under 45 MINUTES! ⚔️ #shorts",
-  "title_hi": "सबसे छोटा युद्ध 45 मिनट से भी कम चला! ⚔️ #shorts",
-  "desc_en": "3 history myths and facts in 30 seconds ⚔️",
-  "desc_hi": "इतिहास के 3 मज़ेदार फैक्ट्स ⚔️",
-  "hashtags": "#history #facts #didyouknow #myths #shorts",
+  "title_en": "A moon with 400 VOLCANOES! 🌋 Jupiter facts #shorts",
+  "title_hi": "400 ज्वालामुखी वाला चांद! 🌋 बृहस्पति #shorts",
+  "desc_en": "This week in 1610, Galileo first saw Jupiter's four big moons 🔭\n3 facts: a hidden ocean and a world full of volcanoes.\nWhich moon would you visit? Comment!",
+  "desc_hi": "1610 में इसी हफ्ते गैलीलियो ने बृहस्पति के चार बड़े चांद देखे 🔭\nआप कौन सा चांद देखना चाहेंगे? कमेंट करें!",
+  "hashtags": "#space #jupiter #science #facts #shorts",
   "tags": [
-   "history facts",
-   "shortest war",
-   "napoleon",
-   "vikings",
+   "jupiter moons",
+   "europa ocean",
+   "io volcanoes",
+   "galileo",
+   "space facts",
    "hindi facts",
    "shorts"
   ],
   "beats": [
    {
     "scene": "3 FACTS",
-    "en": "3 history facts most people get wrong",
-    "hi": "इतिहास के ये तीन फैक्ट्स ज़्यादातर लोग गलत जानते हैं!",
-    "vo": "इतिहास के ये तीन फैक्ट्स ज़्यादातर लोग गलत जानते हैं!"
+    "en": "Jupiter has a moon full of volcanoes - 3 facts",
+    "hi": "बृहस्पति के एक चांद पर सैकड़ों ज्वालामुखी हैं - तीन फैक्ट्स!",
+    "vo": "बृहस्पति के एक चांद पर सैकड़ों ज्वालामुखी हैं! सुनिए तीन फैक्ट्स।"
    },
    {
     "scene": "#1",
-    "en": "The Anglo-Zanzibar War of 1896 lasted under 45 minutes!",
-    "hi": "अठारह सौ छियानवे का एंग्लो-ज़ांज़ीबार युद्ध पैंतालीस मिनट से भी कम चला!",
-    "vo": "अठारह सौ छियानवे का एंग्लो-ज़ांज़ीबार युद्ध पैंतालीस मिनट से भी कम चला!"
+    "en": "On 7 January 1610, Galileo's telescope found moons circling Jupiter - the first moons seen around another planet!",
+    "hi": "सात जनवरी सोलह सौ दस को गैलीलियो की दूरबीन ने बृहस्पति के चारों ओर घूमते चांद खोजे - किसी दूसरे ग्रह के पहले चांद!",
+    "vo": "सात जनवरी, सोलह सौ दस को गैलीलियो की दूरबीन ने बृहस्पति के चारों ओर घूमते चांद खोजे। किसी दूसरे ग्रह के पहले चांद!"
    },
    {
     "scene": "#2",
-    "en": "Napoleon wasn't short - he was about average height for his time.",
-    "hi": "नेपोलियन छोटा नहीं था, वह अपने समय के हिसाब से औसत कद का था।",
-    "vo": "नेपोलियन छोटा नहीं था, वह अपने समय के हिसाब से औसत कद का था।"
+    "en": "Its moon Europa hides an ocean under its ice - maybe twice the water of all Earth's oceans!",
+    "hi": "इसके चांद यूरोपा की बर्फ के नीचे समुद्र छिपा है - शायद धरती के सारे समुद्रों से दोगुना पानी!",
+    "vo": "इसके चांद यूरोपा की बर्फ के नीचे समुद्र छिपा है। शायद धरती के सारे समुद्रों से दोगुना पानी!"
    },
    {
     "scene": "#3",
-    "en": "Vikings didn't wear horned helmets in battle. Which one surprised you? Comment!",
-    "hi": "वाइकिंग्स युद्ध में सींग वाले हेलमेट नहीं पहनते थे। कौन सा फैक्ट चौंकाया? कमेंट करें!",
-    "vo": "वाइकिंग्स युद्ध में सींग वाले हेलमेट नहीं पहनते थे। कौन सा फैक्ट चौंकाया? कमेंट करें!"
+    "en": "Another moon, Io, has about 400 active volcanoes - the most volcanic world we know! Which moon would you visit? Comment!",
+    "hi": "दूसरे चांद आयो पर लगभग चार सौ सक्रिय ज्वालामुखी हैं! आप कौन सा चांद देखना चाहेंगे? कमेंट करें!",
+    "vo": "दूसरे चांद आयो पर लगभग चार सौ सक्रिय ज्वालामुखी हैं। आप कौन सा चांद देखना चाहेंगे? कमेंट करें!"
    }
   ]
  },
